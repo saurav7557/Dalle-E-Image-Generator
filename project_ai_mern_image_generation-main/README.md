@@ -1,7 +1,25 @@
-# Build and Deploy a Full Stack MERN AI Image Generation App  MidJourney & DALL E Clone
-![Image Generation App](https://i.ibb.co/p0f27C2/Thumbnail-9.png)
+# DALL·E Image Generator
 
-### [🌟 Become a top 1% Next.js 13 developer in only one course](https://jsmastery.pro/next13)
-### [🚀 Land your dream programming job in 6 months](https://jsmastery.pro/masterclass)
+A full-stack AI image generation web application built using the MERN stack (MongoDB, Express.js, React, Node.js) and OpenAI's DALL·E API.
 
-### Launch your development career with project-based coaching - https://www.jsmastery.pro
+## Features
+
+- Generate images from text prompts using DALL·E API.
+- Upload and store images on Cloudinary.
+- Create, view, and share AI-generated images.
+- User-friendly interface with modern React features.
+- Backend powered by Express.js and MongoDB.
+
+## Tech Stack
+
+- **Frontend**: React, Vite, Tailwind CSS
+- **Backend**: Node.js, Express.js, MongoDB
+- **APIs**: OpenAI, Cloudinary
+- **Others**: Nodemon, dotenv, eslint
+
+## Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/saurav7557/Dalle-E-Image-Generator.git
